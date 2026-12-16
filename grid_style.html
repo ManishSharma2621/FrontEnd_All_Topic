@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+
+    }
+
+    .main{
+        width:100%;
+        display: grid;
+        grid-template-columns: repeat(4,1fr);
+        gap: 20px;
+        padding:50px;
+    }
+
+    .col{
+        height :100px;
+        background-color: aqua;
+        border-radius: 20px;
+
+    }
+    @media screen and (max-width: 1200px) {
+        .main{
+            grid-template-columns: repeat(4,1fr);
+        }
+    }
+    @media screen and { max-width :992px
+        
+    }
+
+    @media screen and (max-width:576px) {
+        
+    }
+
+
+</style>
+
+<body>
+    <heaher>
+        <h1>
+            My store
+        </h1>
+
+        <p> Explore Our Products</p>
+    </heaher>
+
+    <main class="product-container"></main>
+</body>
+</html>
